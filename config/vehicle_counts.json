@@ -1,0 +1,26 @@
+{
+    "right": {
+        "car": 25,
+        "bus": 16,
+        "truck": 22,
+        "bike": 35
+    },
+    "down": {
+        "car": 25,
+        "bus": 16,
+        "truck": 22,
+        "bike": 35
+    },
+    "left": {
+       "car": 25,
+        "bus": 16,
+        "truck": 22,
+        "bike": 35
+    },
+    "up": {
+       "car": 25,
+        "bus": 16,
+        "truck": 22,
+        "bike": 35
+    }
+}
