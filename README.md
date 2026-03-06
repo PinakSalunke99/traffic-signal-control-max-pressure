@@ -1,3 +1,4 @@
+![Simulation Demo](demo/demo.gif)
 # Smart Traffic Signal Control using Max Pressure Algorithm
 
 This project simulates an intelligent traffic signal system designed to reduce congestion in urban intersections.
